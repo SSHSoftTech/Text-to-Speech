@@ -1,0 +1,8 @@
+{
+  "name": "Text To Speech ",
+  "description": "An elegant, multi-language Text-to-Speech converter that supports English, Hausa, Arabic, and more. Customize pitch, speed, and export high-quality MP3 audio files seamlessly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
